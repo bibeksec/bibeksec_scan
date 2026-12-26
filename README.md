@@ -2,6 +2,8 @@
 
 A small offline scanner that finds common AWS security mistakes in Terraform.
 It needs no cloud account or credentials.
+<img width="1600" height="900" alt="Untitled" src="https://github.com/user-attachments/assets/d2b4e8aa-218a-49ae-857f-877580745a27" />
+
 
 ## Install
 
