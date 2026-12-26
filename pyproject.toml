@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bibeksec-scan"
+version = "0.2.0"
+description = "Small offline Terraform security scanner for AWS"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["python-hcl2>=8.3,<9"]
+
+[project.optional-dependencies]
+aws = ["boto3"]
+web = ["fastapi", "uvicorn"]
+dev = ["pytest", "boto3", "fastapi", "uvicorn", "httpx"]
+
+[project.scripts]
+bibeksec-scan = "bibeksec_scan.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["bibeksec_scan*"]
