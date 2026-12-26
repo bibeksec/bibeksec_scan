@@ -8,6 +8,8 @@ It needs no cloud account or credentials.
     python3 -m venv .venv
     source .venv/bin/activate
     pip install -e ".[dev]"
+    <img width="1600" height="900" alt="Untitled" src="https://github.com/user-attachments/assets/ca49375a-e10b-437c-b30e-72b8a2e27177" />
+
 
 ## Use
 
